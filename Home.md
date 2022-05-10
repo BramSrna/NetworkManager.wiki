@@ -1,1 +1,4 @@
-Welcome to the SwarmManager wiki!
+Robots are often equipped with numerous sensors to track a wide variety data including external and internal data. In a robot swarm (https://en.wikipedia.org/wiki/Swarm_robotics), the amount of information scales with each new robot added to the swarm. This introduces an issue of information management in three regards:
+1. What information to keep on the local machine
+2. In the case of a centralized swarm: what information to send back to the central machine. In the case of a decentralized swarm: what information to store on the network.
+3. How to parse the information for task and swarm improvement
